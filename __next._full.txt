@@ -1,0 +1,102 @@
+1:"$Sreact.fragment"
+3:"static/chunks/3445-dcfd4b5d241b37ad.js"
+4:"static/chunks/7159-0f4b55c58bd7ca3e.js"
+5:"static/chunks/app/layout-a26d15ccf966a239.js"
+6:I[6352,["3445","$3","7159","$4","7177","$5"],"default"]
+7:I[8444,["3445","$3","7159","$4","7177","$5"],"default"]
+8:I[3139,["3445","$3","7159","$4","7177","$5"],"default"]
+9:I[6564,["3445","$3","7159","$4","7177","$5"],"default"]
+a:I[8695,["3445","$3","7159","$4","7177","$5"],"default"]
+b:I[6119,["3445","$3","7159","$4","7177","$5"],"default"]
+c:I[7121,[],""]
+d:I[4581,[],""]
+f:"static/chunks/1859-f7029fdfeb988b63.js"
+10:"static/chunks/8759-0d131de4d32784b9.js"
+11:"static/chunks/1602-6550c0d7e591aa4f.js"
+12:"static/chunks/app/page-2f7a57c5c82884c7.js"
+13:I[2514,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"default"]
+14:I[1501,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"default"]
+1c:"ViewportBoundary"
+1d:I[484,[],"$1c"]
+1f:"MetadataBoundary"
+20:I[484,[],"$1f"]
+21:"$Sreact.suspense"
+23:I[7123,[],"default",1]
+:HL["/_next/static/media/0aa834ed78bf6d07-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/1e41be92c43b3255-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/4c1b5ff8ea720923-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/80841ae24d03ed90-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/bb3ef058b751a6ad-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/ef74cb41ae08e63d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/17112786725fc3a8.css","style"]
+:HL["/_next/static/css/a6aa6587afe1d57b.css","style"]
+:HL["/_next/static/css/0201052fb3841dec.css","style"]
+:HL["/_next/static/css/6976972d1348ead0.css","style"]
+:HL["/_next/static/css/ac00eae9ee337955.css","style"]
+2:T605,(() => {
+  if (location.pathname !== '/old' && location.pathname !== '/old/') return;
+  let skip = false;
+  try {
+    if (sessionStorage.getItem('hero-skip-preload') === '1') {
+      skip = true;
+      sessionStorage.removeItem('hero-skip-preload');
+    }
+  } catch {}
+  if (!skip && document.referrer) {
+    try {
+      const ref = new URL(document.referrer);
+      const nav = performance.getEntriesByType('navigation')[0];
+      const navType = nav && 'type' in nav ? nav.type : 'navigate';
+      if (ref.origin === location.origin && ref.pathname.startsWith('/cases/') && navType === 'navigate') {
+        skip = true;
+      }
+    } catch {}
+  }
+  if (!skip) return;
+  window.__heroSkipPreload = true;
+  const root = document.documentElement;
+  let done = false;
+  const apply = () => {
+    if (done) return true;
+    const pre = document.querySelector('.hero-preloader');
+    if (!pre) return false;
+    done = true;
+    pre.setAttribute('data-skip-preload', '');
+    pre.removeAttribute('data-playing');
+    const sec = pre.closest('.hero-section');
+    if (sec) {
+      sec.removeAttribute('data-preloading');
+      sec.removeAttribute('data-name-wait');
+      sec.setAttribute('data-seen', '');
+      sec.setAttribute('data-named', '');
+    }
+    return true;
+  };
+  if (apply()) return;
+  const mo = new MutationObserver(() => {
+    if (apply()) mo.disconnect();
+  });
+  mo.observe(root, { childList: true, subtree: true });
+  addEventListener('DOMContentLoaded', () => {
+    apply();
+    mo.disconnect();
+  }, { once: true });
+})()e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L13",null,{}],["$","$L14",null,{}],["$","main",null,{"id":"main-content","data-home-v3":"","children":[["$","section",null,{"id":"top","className":"hero-v3_section__hl4x6","data-reveal-skip":"","children":"$L15"}],"$L16","$L17"]}],"$L18"],["$L19","$L1a"],"$L1b"]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/17112786725fc3a8.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/a6aa6587afe1d57b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/0201052fb3841dec.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","className":"__variable_9eecde __variable_046f51 __variable_7a575e","children":["$","body",null,{"className":"bg-[#080a00] text-[#d5d9e2] antialiased","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","a",null,{"href":"#main-content","className":"skip-link","children":"Перейти к содержанию"}],["$","$L6",null,{}],["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{}],["$","$La",null,{"header":["$","$Lb",null,{}],"children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":"$L22"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$23",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"YLTvySkbOZmZAxRb8Yays"}
+24:I[8437,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"Image"]
+25:I[7159,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"ArrowDown"]
+26:I[2248,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"default"]
+27:I[7159,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"CV_URL"]
+28:I[8376,["1859","$f","7159","$4","8759","$10","1602","$11","8974","$12"],"default"]
+29:I[484,[],"OutletBoundary"]
+15:["$","div",null,{"className":"hero-v3_stage__Zz5Pa","children":[["$","div",null,{"className":"hero-v3_photo__hfH_q","children":["$","$L24",null,{"src":"/images/experience-portrait-center.webp","alt":"Тимур Латыпов","fill":true,"unoptimized":true,"priority":true,"sizes":"(max-width: 1280px) 100vw, 80vw","className":"object-cover","style":{"objectPosition":"var(--portrait-pos)"}}]}],["$","div",null,{"className":"hero-v3_body__5cYz9 hero-v3_col__dGGnR","children":[["$","p",null,{"className":"hero-v3_kicker__OZfUZ","children":"E-commerce · FinTech"}],["$","h1",null,{"className":"hero-v3_title__ptL7J","children":"Тимур Латыпов"}],["$","p",null,{"className":"hero-v3_desc__Pjl2g","children":["Продуктовый дизайнер и ",["$","span",null,{"className":"hero-v3_nowrap__0D6NP","children":"дизайн-инженер"}],"."," ","С помощью ИИ сам делаю работающие прототипы и проверяю на них идеи."]}],["$","a",null,{"href":"#portfolio","className":"hero-v3_cta__fK72k","children":[["$","span",null,{"children":"Смотреть кейсы"}],["$","$L25",null,{"className":"hero-v3_ctaArrow__nkl29"}]]}]]}]]}]
+16:["$","$L26",null,{"variant":"v3"}]
+17:["$","section",null,{"id":"experience","className":"experience-v3_section__V_qCf","data-reveal-skip":"","children":["$","div",null,{"className":"wrapper","children":[["$","div",null,{"className":"section-heading","style":{"marginBottom":"9rem","marginTop":"2rem"},"children":[["$","div",null,{"className":"section-heading-row flex items-baseline justify-between","style":{"gap":"2.4rem","marginBottom":"4.4rem"},"children":[["$","h3",null,{"className":"section-heading-title font-bold uppercase","style":{"fontFamily":"var(--font-jura)","fontSize":"2rem","lineHeight":"2.4rem","letterSpacing":"0.1em","color":"#9ca1ab"},"children":"Карьера и продукты"}],["$","a",null,{"href":"$27","target":"_blank","rel":"noopener noreferrer","className":"experience-v3_headLink__F0Nk9","children":[["$","span",null,{"children":"Полное резюме (PDF)"}],["$","svg",null,{"className":"experience-v3_icon__qQJEl","viewBox":"0 0 16 16","fill":"none","aria-hidden":"true","children":["$","path",null,{"d":"M4.75 11.25 11.25 4.75M6 4.75h5.25V10","stroke":"currentColor","strokeWidth":"1.5","strokeLinecap":"round","strokeLinejoin":"round"}]}]]}]]}],["$","div",null,{"className":"section-heading-divider flex items-center","aria-hidden":"true","children":[["$","span",null,{"className":"flex-shrink-0 rounded-sm bg-[#d5d9e2]","style":{"width":"5.6rem","height":"0.6rem"}}],["$","div",null,{"className":"SectionHeading_line__aomkK"}],["$","span",null,{"className":"flex-shrink-0 rounded-sm bg-[#f2f3f6]","style":{"width":"0.6rem","height":"0.6rem"}}]]}]]}],["$","ol",null,{"className":"experience-v3_list__9HYuK","children":[["$","li","mindbox",{"className":"experience-v3_row__MVoqz","children":[["$","p",null,{"className":"experience-v3_years__6O2CL","children":"2025 — 2026"}],["$","div",null,{"className":"experience-v3_meta__pgBYS","children":[["$","h3",null,{"className":"experience-v3_company__C024V","children":"Mindbox"}],["$","p",null,{"className":"experience-v3_role__dUhYy","children":"Product Designer"}]]}],["$","p",null,{"className":"experience-v3_desc__e9lPQ","children":"CDP-платформа автоматизации маркетинга. Вёл модуль фильтрации, на котором маркетологи собирают сегменты для рассылок, — от аудита и исследования до юзабилити-тестов и передачи в разработку."}]]}],["$","li","white-level",{"className":"experience-v3_row__MVoqz","children":[["$","p",null,{"className":"experience-v3_years__6O2CL","children":"2024 — 2025"}],["$","div",null,{"className":"experience-v3_meta__pgBYS","children":[["$","h3",null,{"className":"experience-v3_company__C024V","children":"White Level"}],["$","p",null,{"className":"experience-v3_role__dUhYy","children":"Product Designer"}]]}],["$","p",null,{"className":"experience-v3_desc__e9lPQ","children":"Довёл до запуска MVP систему международных денежных переводов для филиалов: сценарии операциониста и HQ-офиса, требования регулятора, дизайн-система с нуля."}]]}],["$","li","sparklingtide",{"className":"experience-v3_row__MVoqz","children":[["$","p",null,{"className":"experience-v3_years__6O2CL","children":"2022 — 2024"}],["$","div",null,{"className":"experience-v3_meta__pgBYS","children":[["$","h3",null,{"className":"experience-v3_company__C024V","children":"Sparklingtide"}],["$","p",null,{"className":"experience-v3_role__dUhYy","children":"UX/UI Designer"}]]}],["$","p",null,{"className":"experience-v3_desc__e9lPQ","children":"В аутстаффе работал в командах заказчиков над их продуктами: финансовая модель S.Finance для Самолёта, инвентаризация ИТ-инфраструктуры для Ростелекома, управление проектами Spaces."}]]}]]}]]}]}]
+18:["$","$L28",null,{"variant":"v3"}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/6976972d1348ead0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/ac00eae9ee337955.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1b:["$","$L29",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#08090a"}]]
+2b:I[6869,[],"IconMark"]
+22:[["$","title","0",{"children":"Тимур Латыпов — Продуктовый дизайнер"}],["$","meta","1",{"name":"description","content":"Продуктовый дизайнер и дизайн-инженер в E-commerce и FinTech. С помощью ИИ сам делаю работающие прототипы и проверяю на них идеи."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"name":"google-site-verification","content":"XM56tkXGJuTj2uECBx9fz_101BUZbZKKqam38nk7uIU"}],["$","meta","4",{"property":"og:title","content":"Тимур Латыпов — Продуктовый дизайнер"}],["$","meta","5",{"property":"og:description","content":"Продуктовый дизайнер и дизайн-инженер в E-commerce и FinTech. С помощью ИИ сам делаю работающие прототипы и проверяю на них идеи."}],["$","meta","6",{"property":"og:url","content":"https://stage.timlatypov.ru/"}],["$","meta","7",{"property":"og:site_name","content":"Тимур Латыпов"}],["$","meta","8",{"property":"og:locale","content":"und"}],["$","meta","9",{"property":"og:image","content":"https://stage.timlatypov.ru/images/og-home-v4.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Тимур Латыпов — Продуктовый дизайнер"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Тимур Латыпов — Продуктовый дизайнер"}],["$","meta","16",{"name":"twitter:description","content":"Продуктовый дизайнер и дизайн-инженер в E-commerce и FinTech. С помощью ИИ сам делаю работающие прототипы и проверяю на них идеи."}],["$","meta","17",{"name":"twitter:image","content":"https://stage.timlatypov.ru/images/og-home-v4.jpg"}],["$","link","18",{"rel":"icon","href":"/favicon.ico?dacaa60d5f2a5cfa","type":"image/x-icon","sizes":"16x16"}],["$","link","19",{"rel":"icon","href":"/icon.svg?08727a46246cafeb","type":"image/svg+xml","sizes":"any"}],["$","link","20",{"rel":"apple-touch-icon","href":"/apple-icon.png?95506372cbcbedf9","type":"image/png","sizes":"180x180"}],["$","$L2b","21",{}]]
+2a:null
